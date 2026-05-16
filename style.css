@@ -1,0 +1,440 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+header h1 {
+    color: #5A7D9A;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: black;
+}
+
+.hero {
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+
+.content {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.content h2 {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #000;
+}
+
+.content p {
+    font-size: 14px;
+}
+
+.content ul {
+    padding-left: 20px;
+}
+
+.content li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.link {
+    color: #0073e6;
+    cursor: pointer;
+}
+
+.social {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.social-section {
+    background: #eee;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.social-section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* Har bir icon rangi */
+.icon.x {
+    background: #000;
+}
+
+.icon.youtube {
+    background: red;
+}
+
+.icon.link {
+    background: #3b5d4f;
+}
+
+/* hover effekt */
+.icon:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+
+
+
+
+/* 2page */
+
+.books {
+    padding: 40px;
+}
+
+.books h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.book-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.book-left img {
+    width: 200px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.book-right {
+    max-width: 400px;
+    text-align: left;
+}
+
+.book-right h3 {
+    text-align: center;
+    color: #1a4d80;
+    font-size: 26px;
+}
+
+.book-right p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.book-head {
+    text-align: center;
+}
+
+
+button {
+
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.tyranny {
+    background: white;
+    padding: 40px;
+}
+
+.tyranny h3 {
+    font-size: 24px;
+}
+
+.tyranny p {
+    max-width: 600px;
+    margin: 10px auto;
+    font-size: 14px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    text-align: center;
+}
+
+.card img {
+    width: 120px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card p {
+    font-size: 12px;
+}
+
+.books-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    padding: 60px 20px;
+    background-color: #e9e9e9;
+}
+
+/* cards*/
+.book-item {
+    text-align: center;
+    width: 260px;
+}
+
+/* rasm */
+.book-item img {
+    width: 200px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+.book-name {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* btn CONTAINER */
+.store-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* btn */
+.btn {
+    background: #000;
+    color: #fff;
+    padding: 8px 14px;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+
+
+.btn:active {
+    background: red;
+    transform: scale(0.95);
+}
+
+/* hover */
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
+
+/* FOOTER */
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 40px 20px;
+    position: relative;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 40px;
+}
+
+.logo-text p {
+    margin: 0;
+    line-height: 1.2;
+}
+
+.links {
+    margin: 15px 0;
+}
+
+.links a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.links a:hover {
+    color: #fff;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+/* Back to top button */
+.back-to-top {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    background: transparent;
+    border: 1px solid #aaa;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.back-to-top:hover {
+    background: #fff;
+    color: #000;
+}
+
+
+/* 3page */
+
+.header-block {
+    background: #dcdcdc;
+    text-align: center;
+    padding: 15px;
+}
+
+.main-title {
+    margin: 0;
+    font-size: 26px;
+}
+
+.nav-menu {
+    margin-top: 10px;
+}
+
+.nav-menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN */
+.content-wrapper {
+    width: 70%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+/* TITLE */
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* MEDIA */
+.media-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.media-box img {
+    width: 80%;
+    max-width: 600px;
+}
+
+.media-caption {
+    font-size: 12px;
+    color: gray;
+}
+
+/* TEXT */
+.info-text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* LIST */
+.list-group {
+    margin-top: 30px;
+}
+
+.list-title {
+    text-align: center;
+    font-style: italic;
+}
+
+.list-group ul {
+    padding-left: 20px;
+}
+
+.list-group li {
+    margin-bottom: 8px;
+}
